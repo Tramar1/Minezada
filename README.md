@@ -1,0 +1,2 @@
+# Minezada
+Minezada server
